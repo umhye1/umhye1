@@ -13,12 +13,12 @@
 
 - 개인 카페 사장님의 매입과 근무표 결정을 돕는 AI 서비스 **[SOLution](https://github.com/02junho/SOLution)** AI 기능 개발 (2026.11)
   - FastAPI·Claude 기반 자연어 요청 해석, 누락 조건 확인 질문 및 계산 결과 설명 기능 개발
-  - **신한 커리어넥스트 최종 프로젝트 최우수상**
+  - **신한 커리어넥스트 최종 프로젝트 최우수상(1위)**
+  - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
 - 고령층을 위한 AI 음성 금융 서비스 **[이음(Ieum)](https://umhye1.github.io/work/ieum/)** Backend 개발 (2026.09)
-  - 규칙 기반 대면·비대면 채널 판정 및 이용 이력과 재시도·혼란·도움 요청을 반영한 대면 지원 제안
-  - 생활 일정 기반 영업점 방문 추천과 연속 슬롯 예약 구현, 슬롯 잠금·조건부 차감·멱등 처리로 예약 정합성 확보
-  - Flutter 음성 인식 재시작 및 무응답 폴링 장애 수정
+  - 대면·비대면 업무 판정과 영업점 방문 추천·예약 기능 구현
+  - Flutter 음성 인식 재시작 오류 수정
   - **2026 KB IT’s Your Life 해커톤 장려상**
   - [Backend](https://github.com/kb-ieum/ieum-api-server) · [Mobile](https://github.com/kb-ieum/ieum-mobile-app) (비공개 저장소, 접근 권한 필요)
 
@@ -38,6 +38,10 @@
 - 반려인을 위한 반려동물 산책 플랫폼 **[Fit-a-Pet](https://github.com/umhye1/Fit-a-PetFE)** Full Stack 개발 (2025.02 – 2025.11)
   - React 기반 Frontend 및 Spring 기반 Backend 개발 참여
   - [Frontend](https://github.com/umhye1/Fit-a-PetFE) · [Backend](https://github.com/jjmmnd/Fit-a-PetBE) · [Service](https://fitapet.vercel.app)
+
+- 지정헌혈 요청과 참여를 연결하는 커뮤니티 **[BloodTrail](https://github.com/demo-Bloodtrail/bloodtrail-fe)** Frontend 개발 (2024.01 – 2024.02)
+  - React 기반 지정헌혈 요청 게시판 및 프리미엄 결제 화면 개발
+  - KG이니시스 결제 결과 처리와 서버 등록 연동, Socket.IO 실시간 채팅 연동
 
 ## 🛠️ Stacks & Tools
 
