@@ -16,11 +16,10 @@
   - FastAPI·Claude 기반 자연어 요청 해석, 누락 조건 확인 질문 및 계산 결과 설명 기능 개발
   - **신한 커리어넥스트 금융 AI 에이전트 경진대회 최우수상(1위)**
 
-- 고령층을 위한 AI 음성 금융 서비스 **[이음(Ieum)](https://umhye1.github.io/work/ieum/)** Backend 개발 (2026.09)
+- 고령층을 위한 AI 음성 금융 서비스 **[이음(Ieum)](https://github.com/kb-ieum/ieum-api-server)** Backend 개발 (2026.09)
   - 대면·비대면 업무 판정과 영업점 방문 추천·예약 기능 구현
   - Flutter 음성 인식 재시작 오류 수정
   - **2026 KB IT’s Your Life 해커톤 장려상**
-  - [Backend](https://github.com/kb-ieum/ieum-api-server) · [Mobile](https://github.com/kb-ieum/ieum-mobile-app)
 
 - 가족 생애주기 금융 관리 서비스 **[Azas](https://github.com/KB-Final-PJT-27-4/Azas)** Backend 개발 (2026.07 – 2026.08)
   - 부모·자녀 계정 연결, 용돈 요청·미션·이체 등 가족 금융 API 개발
