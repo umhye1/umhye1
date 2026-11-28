@@ -11,6 +11,13 @@
 
 ## 💻 Projects
 
+- 고령층을 위한 AI 음성 금융 서비스 **[이음(Ieum)](https://umhye1.github.io/work/ieum/)** Backend 개발 (2026.09)
+  - 규칙 기반 대면·비대면 채널 판정 및 이용 이력과 재시도·혼란·도움 요청을 반영한 대면 지원 제안
+  - 생활 일정 기반 영업점 방문 추천과 연속 슬롯 예약 구현, 슬롯 잠금·조건부 차감·멱등 처리로 예약 정합성 확보
+  - Flutter 음성 인식 재시작 및 무응답 폴링 장애 수정
+  - **2026 KB IT’s Your Life 해커톤 장려상**
+  - [Backend](https://github.com/kb-ieum/ieum-api-server) · [Mobile](https://github.com/kb-ieum/ieum-mobile-app) (비공개 저장소, 접근 권한 필요)
+
 - 가족 생애주기 금융 관리 서비스 **[Azas](https://github.com/KB-Final-PJT-27-4/Azas)** Backend 개발 (2026.07 – 2026.08)
   - 부모·자녀 계정 연결, 용돈 요청·미션·이체 등 가족 금융 API 개발
   - 자산·양육비 리포트, 생애주기 체크리스트, 홈 대시보드 집계 API 구현
