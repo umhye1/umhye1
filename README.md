@@ -4,6 +4,7 @@
 
 ## 🏫 Experience & Social Activity
 
+- **신한 커리어넥스트** (2026.09.01 - 11.27)
 - **KB IT's Your Life 7기** Full Stack (2026.03 – 08)
 - 컴퓨터공학과 학술동아리 부학회장 (2021.03 – 2025.02)
 - **U.M.C 5기** Frontend (2023.03 – 2024.02)
@@ -13,14 +14,13 @@
 
 - 개인 카페 사장님의 매입과 근무표 결정을 돕는 AI 서비스 **[SOLution](https://github.com/02junho/SOLution)** AI 기능 개발 (2026.11)
   - FastAPI·Claude 기반 자연어 요청 해석, 누락 조건 확인 질문 및 계산 결과 설명 기능 개발
-  - **신한 커리어넥스트 최종 프로젝트 최우수상(1위)**
-  - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+  - **신한 커리어넥스트 금융 AI 에이전트 경진대회 최우수상(1위)**
 
 - 고령층을 위한 AI 음성 금융 서비스 **[이음(Ieum)](https://umhye1.github.io/work/ieum/)** Backend 개발 (2026.09)
   - 대면·비대면 업무 판정과 영업점 방문 추천·예약 기능 구현
   - Flutter 음성 인식 재시작 오류 수정
   - **2026 KB IT’s Your Life 해커톤 장려상**
-  - [Backend](https://github.com/kb-ieum/ieum-api-server) · [Mobile](https://github.com/kb-ieum/ieum-mobile-app) (비공개 저장소, 접근 권한 필요)
+  - [Backend](https://github.com/kb-ieum/ieum-api-server) · [Mobile](https://github.com/kb-ieum/ieum-mobile-app)
 
 - 가족 생애주기 금융 관리 서비스 **[Azas](https://github.com/KB-Final-PJT-27-4/Azas)** Backend 개발 (2026.07 – 2026.08)
   - 부모·자녀 계정 연결, 용돈 요청·미션·이체 등 가족 금융 API 개발
@@ -54,6 +54,11 @@
 ![MyBatis](https://img.shields.io/badge/MyBatis-BF0000?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
 ### Frontend
 
